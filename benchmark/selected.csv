@@ -1,0 +1,6 @@
+model,regression_gain_pct,allocation_gain_pct,improved_splits,exact_match_pct
+Linear SVM / SVR,5.17,-0.23,329,16.28
+Spline GAM,4.14,-1.0,318,15.38
+XGBoost,6.05,-15.87,295,11.54
+Extra Trees,2.89,0.82,326,15.79
+Modified Huber / Huber,3.58,1.01,380,15.79

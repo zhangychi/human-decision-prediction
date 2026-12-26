@@ -1,0 +1,26 @@
+model,accuracy_pct,mae_gain_pct,edit_similarity_pct
+Averaged SGD,66.67,3.14,48.51
+Linear SVM / SVR,65.62,3.27,50.29
+K-means prototype,63.21,0.43,48.83
+CART,62.5,-3.14,46.9
+LightGBM,63.53,-0.41,51.54
+Spline GAM,66.67,1.97,52.1
+RBF features + SGD,66.67,-0.26,51.89
+XGBoost,63.44,3.01,46.67
+Extra Trees,66.67,2.15,51.08
+Modified Huber / Huber,62.5,2.5,50.29
+Passive-aggressive,60.32,-5.68,47.54
+Factorization machine,54.55,-2.71,38.14
+NHB MLP (adapted),63.67,-0.51,42.79
+Sparse MLP (SET),62.5,-1.43,42.79
+TextCNN,65.68,0.9,50.14
+FT-Transformer,64.6,0.56,41.08
+DCN V2,62.68,0.12,42.89
+Tabular ResNet,63.16,0.51,45.9
+TabNet,53.85,-5.02,41.46
+TabM,64.71,0.99,42.79
+Extreme learning machine,65.51,-1.75,50.61
+Neural additive model,64.71,-0.1,43.63
+fastText (adapted),63.29,-1.78,42.86
+MiniLM + prediction head,63.2,0.64,46.15
+task-DyVA (adapted),63.64,0.81,42.79

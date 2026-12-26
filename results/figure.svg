@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="Arial, sans-serif" role="img"><title>How much does a voting history help?</title>
+<rect x="0" y="0" width="960" height="478" rx="14" fill="#f5f8f8"/>
+<rect x="34" y="30" width="16" height="5" rx="0" fill="#006e62"/>
+<text x="61" y="38" font-size="15" fill="#006e62" font-weight="700" text-anchor="start">PUBLIC DATA    /    UCI CONGRESSIONAL VOTING RECORDS</text>
+<text x="34" y="82" font-size="30" fill="#142e43" font-weight="700" text-anchor="start">How much does a voting history help?</text>
+<text x="35" y="115" font-size="18" fill="#465f70" font-weight="400" text-anchor="start">Each row predicts the same 6,558 votes. Accuracy and Brier loss give each member equal weight.</text>
+<text x="35" y="162" font-size="14" fill="#465f70" font-weight="700" text-anchor="start">OTHER VOTES</text>
+<text x="745" y="162" font-size="14" fill="#465f70" font-weight="700" text-anchor="end">ACCURACY</text>
+<text x="920" y="162" font-size="14" fill="#465f70" font-weight="700" text-anchor="end">BRIER LOSS</text>
+<text x="35" y="206" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">None</text>
+<rect x="183" y="190" width="434" height="20" rx="4" fill="#e1e9ec"/>
+<rect x="183" y="190" width="244.96652600000002" height="20" rx="4" fill="#617889"/>
+<text x="745" y="207" font-size="21" fill="#617889" font-weight="700" text-anchor="end">56.4%</text>
+<text x="920" y="207" font-size="20" fill="#142e43" font-weight="400" text-anchor="end">0.240</text>
+<text x="35" y="257" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">2 votes</text>
+<rect x="183" y="241" width="434" height="20" rx="4" fill="#e1e9ec"/>
+<rect x="183" y="241" width="328.249824" height="20" rx="4" fill="#006e62"/>
+<text x="745" y="258" font-size="21" fill="#006e62" font-weight="700" text-anchor="end">75.6%</text>
+<text x="920" y="258" font-size="20" fill="#142e43" font-weight="400" text-anchor="end">0.167</text>
+<text x="35" y="308" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">4 votes</text>
+<rect x="183" y="292" width="434" height="20" rx="4" fill="#e1e9ec"/>
+<rect x="183" y="292" width="339.150168" height="20" rx="4" fill="#006e62"/>
+<text x="745" y="309" font-size="21" fill="#006e62" font-weight="700" text-anchor="end">78.1%</text>
+<text x="920" y="309" font-size="20" fill="#142e43" font-weight="400" text-anchor="end">0.150</text>
+<text x="35" y="359" font-size="19" fill="#142e43" font-weight="700" text-anchor="start">8 votes</text>
+<rect x="183" y="343" width="434" height="20" rx="4" fill="#e1e9ec"/>
+<rect x="183" y="343" width="344.263556" height="20" rx="4" fill="#006e62"/>
+<text x="745" y="360" font-size="21" fill="#006e62" font-weight="700" text-anchor="end">79.3%</text>
+<text x="920" y="360" font-size="20" fill="#142e43" font-weight="400" text-anchor="end">0.139</text>
+<text x="183" y="393" font-size="15" fill="#465f70" font-weight="400" text-anchor="start">0%</text>
+<text x="617" y="393" font-size="15" fill="#465f70" font-weight="400" text-anchor="end">100%</text>
+<rect x="34" y="414" width="892" height="1" rx="0" fill="#c9d6d8"/>
+<text x="35" y="452" font-size="16" fill="#465f70" font-weight="400" text-anchor="start">431 eligible members    /    5 member-held-out folds    /    Higher accuracy and lower Brier loss are better</text>
+</svg>

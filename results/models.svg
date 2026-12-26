@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="Arial, sans-serif" role="img"><title>Accuracy alone misses probability errors</title>
+<rect x="0" y="0" width="960" height="478" rx="14" fill="#f5f8f8"/>
+<rect x="34" y="30" width="16" height="5" rx="0" fill="#006e62"/>
+<text x="61" y="38" font-size="15" fill="#006e62" font-weight="700" text-anchor="start">PUBLIC DATA    /    5 MODELS</text>
+<text x="34" y="82" font-size="30" fill="#142e43" font-weight="700" text-anchor="start">Accuracy alone misses probability errors</text>
+<text x="35" y="115" font-size="18" fill="#465f70" font-weight="400" text-anchor="start">Same targets and reference folds. The issue rate uses no personal history.</text>
+<text x="35" y="160" font-size="14" fill="#465f70" font-weight="700" text-anchor="start">MODEL</text>
+<text x="510" y="160" font-size="14" fill="#465f70" font-weight="700" text-anchor="end">ACCURACY</text>
+<text x="919" y="160" font-size="14" fill="#465f70" font-weight="700" text-anchor="end">BRIER LOSS</text>
+<text x="35" y="201" font-size="18" fill="#142e43" font-weight="700" text-anchor="start">Issue rate</text>
+<rect x="192" y="187" width="238" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="192" y="187" width="134.33648200000002" height="16" rx="3" fill="#006e62"/>
+<text x="510" y="201" font-size="18" fill="#006e62" font-weight="700" text-anchor="end">56.44%</text>
+<rect x="576" y="187" width="254" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="576" y="187" width="244.264688" height="16" rx="3" fill="#b14a24"/>
+<text x="919" y="201" font-size="18" fill="#b14a24" font-weight="700" text-anchor="end">0.2404</text>
+<text x="35" y="246" font-size="18" fill="#142e43" font-weight="700" text-anchor="start">Similarity</text>
+<rect x="192" y="232" width="238" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="192" y="232" width="188.789692" height="16" rx="3" fill="#006e62"/>
+<text x="510" y="246" font-size="18" fill="#006e62" font-weight="700" text-anchor="end">79.32%</text>
+<rect x="576" y="232" width="254" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="576" y="232" width="141.296136" height="16" rx="3" fill="#b14a24"/>
+<text x="919" y="246" font-size="18" fill="#b14a24" font-weight="700" text-anchor="end">0.1391</text>
+<text x="35" y="291" font-size="18" fill="#142e43" font-weight="700" text-anchor="start">Naive Bayes</text>
+<rect x="192" y="277" width="238" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="192" y="277" width="186.94423999999998" height="16" rx="3" fill="#006e62"/>
+<text x="510" y="291" font-size="18" fill="#006e62" font-weight="700" text-anchor="end">78.55%</text>
+<rect x="576" y="277" width="254" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="576" y="277" width="174.357792" height="16" rx="3" fill="#b14a24"/>
+<text x="919" y="291" font-size="18" fill="#b14a24" font-weight="700" text-anchor="end">0.1716</text>
+<text x="35" y="336" font-size="18" fill="#142e43" font-weight="700" text-anchor="start">Logistic</text>
+<rect x="192" y="322" width="238" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="192" y="322" width="188.333922" height="16" rx="3" fill="#006e62"/>
+<text x="510" y="336" font-size="18" fill="#006e62" font-weight="700" text-anchor="end">79.13%</text>
+<rect x="576" y="322" width="254" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="576" y="322" width="144.591024" height="16" rx="3" fill="#b14a24"/>
+<text x="919" y="336" font-size="18" fill="#b14a24" font-weight="700" text-anchor="end">0.1423</text>
+<text x="35" y="381" font-size="18" fill="#142e43" font-weight="700" text-anchor="start">Extra Trees</text>
+<rect x="192" y="367" width="238" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="192" y="367" width="187.806038" height="16" rx="3" fill="#006e62"/>
+<text x="510" y="381" font-size="18" fill="#006e62" font-weight="700" text-anchor="end">78.91%</text>
+<rect x="576" y="367" width="254" height="16" rx="3" fill="#e1e9ec"/>
+<rect x="576" y="367" width="142.58137599999998" height="16" rx="3" fill="#b14a24"/>
+<text x="919" y="381" font-size="18" fill="#b14a24" font-weight="700" text-anchor="end">0.1403</text>
+<rect x="34" y="414" width="892" height="1" rx="0" fill="#c9d6d8"/>
+<text x="35" y="452" font-size="16" fill="#465f70" font-weight="400" text-anchor="start">Accuracy: 0 to 100% (higher is better)     /     Brier loss: 0 to 0.25 (lower is better)</text>
+</svg>

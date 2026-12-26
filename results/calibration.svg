@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="Arial, sans-serif" role="img"><title>How often does a predicted yes become a yes?</title>
+<rect x="0" y="0" width="960" height="478" rx="14" fill="#f5f8f8"/>
+<rect x="34" y="30" width="16" height="5" rx="0" fill="#006e62"/>
+<text x="61" y="38" font-size="15" fill="#006e62" font-weight="700" text-anchor="start">PUBLIC DATA    /    RELIABILITY</text>
+<text x="34" y="82" font-size="30" fill="#142e43" font-weight="700" text-anchor="start">How often does a predicted yes become a yes?</text>
+<text x="35" y="115" font-size="18" fill="#465f70" font-weight="400" text-anchor="start">Horizontal: mean predicted probability. Vertical: observed fraction. Each dot represents one bin.</text>
+<text x="185" y="154" font-size="18" fill="#142e43" font-weight="700" text-anchor="middle">Similarity</text>
+<path d="M85 168 L85 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M85 368 L285 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="85" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">0%</text>
+<text x="75" y="373" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">0%</text>
+<path d="M185.0 168 L185.0 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M85 268.0 L285 268.0" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="185.0" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">50%</text>
+<text x="75" y="273.0" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">50%</text>
+<path d="M285 168 L285 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M85 168 L285 168" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="285" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">100%</text>
+<text x="75" y="173" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">100%</text>
+<path d="M85 368 L285 168" fill="none" stroke="#465f70" stroke-width="2"/>
+<circle cx="99.922" cy="363.4888" r="5.5" fill="#006e62"/>
+<circle cx="115.495" cy="353.338" r="5.5" fill="#006e62"/>
+<circle cx="134.4588" cy="331.2312" r="5.5" fill="#006e62"/>
+<circle cx="155.4974" cy="300.353" r="5.5" fill="#006e62"/>
+<circle cx="175.029" cy="271.6242" r="5.5" fill="#006e62"/>
+<circle cx="194.3078" cy="250.5634" r="5.5" fill="#006e62"/>
+<circle cx="214.5384" cy="236.7258" r="5.5" fill="#006e62"/>
+<circle cx="234.678" cy="206.1778" r="5.5" fill="#006e62"/>
+<circle cx="256.2814" cy="180.7108" r="5.5" fill="#006e62"/>
+<circle cx="273.1938" cy="172.429" r="5.5" fill="#006e62"/>
+<text x="486" y="154" font-size="18" fill="#142e43" font-weight="700" text-anchor="middle">Naive Bayes</text>
+<path d="M386 168 L386 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M386 368 L586 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="386" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">0%</text>
+<text x="376" y="373" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">0%</text>
+<path d="M486.0 168 L486.0 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M386 268.0 L586 268.0" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="486.0" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">50%</text>
+<text x="376" y="273.0" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">50%</text>
+<path d="M586 168 L586 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M386 168 L586 168" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="586" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">100%</text>
+<text x="376" y="173" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">100%</text>
+<path d="M386 368 L586 168" fill="none" stroke="#465f70" stroke-width="2"/>
+<circle cx="387.7858" cy="335.499" r="5.5" fill="#b14a24"/>
+<circle cx="415.0798" cy="281.7254" r="5.5" fill="#b14a24"/>
+<circle cx="436.2248" cy="277.2896" r="5.5" fill="#b14a24"/>
+<circle cx="456.0062" cy="267.3104" r="5.5" fill="#b14a24"/>
+<circle cx="476.3052" cy="261.1216" r="5.5" fill="#b14a24"/>
+<circle cx="496.0004" cy="257.0322" r="5.5" fill="#b14a24"/>
+<circle cx="516.481" cy="259.7128" r="5.5" fill="#b14a24"/>
+<circle cx="536.0853999999999" cy="260.22220000000004" r="5.5" fill="#b14a24"/>
+<circle cx="556.6798" cy="252.2106" r="5.5" fill="#b14a24"/>
+<circle cx="584.5164" cy="193.4924" r="5.5" fill="#b14a24"/>
+<text x="787" y="154" font-size="18" fill="#142e43" font-weight="700" text-anchor="middle">Extra Trees</text>
+<path d="M687 168 L687 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M687 368 L887 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="687" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">0%</text>
+<text x="677" y="373" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">0%</text>
+<path d="M787.0 168 L787.0 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M687 268.0 L887 268.0" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="787.0" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">50%</text>
+<text x="677" y="273.0" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">50%</text>
+<path d="M887 168 L887 368" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<path d="M687 168 L887 168" fill="none" stroke="#ccd9df" stroke-width="1"/>
+<text x="887" y="390" font-size="14" fill="#465f70" font-weight="400" text-anchor="middle">100%</text>
+<text x="677" y="173" font-size="14" fill="#465f70" font-weight="400" text-anchor="end">100%</text>
+<path d="M687 368 L887 168" fill="none" stroke="#465f70" stroke-width="2"/>
+<circle cx="697.063" cy="358.139" r="5.5" fill="#006e62"/>
+<circle cx="716.7556" cy="344.9886" r="5.5" fill="#006e62"/>
+<circle cx="736.5912" cy="320.87760000000003" r="5.5" fill="#006e62"/>
+<circle cx="757.137" cy="300.5582" r="5.5" fill="#006e62"/>
+<circle cx="777.2022" cy="275.08119999999997" r="5.5" fill="#006e62"/>
+<circle cx="796.6046" cy="257.983" r="5.5" fill="#006e62"/>
+<circle cx="816.5926" cy="241.2744" r="5.5" fill="#006e62"/>
+<circle cx="837.2164" cy="220.95399999999998" r="5.5" fill="#006e62"/>
+<circle cx="857.1442" cy="187.5616" r="5.5" fill="#006e62"/>
+<circle cx="878.5536" cy="174.457" r="5.5" fill="#006e62"/>
+<rect x="34" y="414" width="892" height="1" rx="0" fill="#c9d6d8"/>
+<text x="35" y="452" font-size="16" fill="#465f70" font-weight="400" text-anchor="start">Diagonal: perfect calibration    /    Ten equal-width bins    /    Pooled votes, 8 observed positions</text>
+</svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 1174" width="1040" height="1174" font-family="Arial,sans-serif" role="img">
+<title>25 baselines across three prediction tasks</title>
+<rect x="0" y="0" width="1040" height="1174" fill="#f5f8f8" rx="14"/>
+<rect x="34" y="30" width="16" height="5" fill="#006e62" rx="0"/>
+<text x="61" y="38" fill="#006e62" font-size="15" font-weight="700" text-anchor="start">COLLABORATIVE RESEARCH    /    PRELIMINARY RESULTS</text>
+<text x="34" y="82" fill="#142e43" font-size="32" font-weight="700" text-anchor="start">25 baselines across three prediction tasks</text>
+<text x="35" y="117" fill="#476174" font-size="18" font-weight="400" text-anchor="start">Each entry is a median over fixed test splits. Compare models within each column.</text>
+<text x="35" y="171" fill="#476174" font-size="16" font-weight="700" text-anchor="start">MODEL</text>
+<text x="416" y="158" fill="#142e43" font-size="19" font-weight="700" text-anchor="middle">Choice accuracy</text>
+<text x="416" y="182" fill="#476174" font-size="16" font-weight="400" text-anchor="middle">682 splits</text>
+<text x="35" y="220" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Averaged SGD</text>
+<rect x="310" y="199" width="213" height="31" fill="#006e62" rx="4"/>
+<text x="416" y="220" fill="white" font-size="18" font-weight="700" text-anchor="middle">66.67%</text>
+<text x="35" y="255" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Linear SVM / SVR</text>
+<rect x="310" y="234" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="255" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">65.62%</text>
+<text x="35" y="290" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">K-means prototype</text>
+<rect x="310" y="269" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="290" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.21%</text>
+<text x="35" y="325" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">CART</text>
+<rect x="310" y="304" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="325" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">62.50%</text>
+<text x="35" y="360" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">LightGBM</text>
+<rect x="310" y="339" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="360" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.53%</text>
+<text x="35" y="395" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Spline GAM</text>
+<rect x="310" y="374" width="213" height="31" fill="#006e62" rx="4"/>
+<text x="416" y="395" fill="white" font-size="18" font-weight="700" text-anchor="middle">66.67%</text>
+<text x="35" y="430" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">RBF features + SGD</text>
+<rect x="310" y="409" width="213" height="31" fill="#006e62" rx="4"/>
+<text x="416" y="430" fill="white" font-size="18" font-weight="700" text-anchor="middle">66.67%</text>
+<text x="35" y="465" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">XGBoost</text>
+<rect x="310" y="444" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="465" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.44%</text>
+<text x="35" y="500" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Extra Trees</text>
+<rect x="310" y="479" width="213" height="31" fill="#006e62" rx="4"/>
+<text x="416" y="500" fill="white" font-size="18" font-weight="700" text-anchor="middle">66.67%</text>
+<text x="35" y="535" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Modified Huber / Huber</text>
+<rect x="310" y="514" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="535" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">62.50%</text>
+<text x="35" y="570" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Passive-aggressive</text>
+<rect x="310" y="549" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="570" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">60.32%</text>
+<text x="35" y="605" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Factorization machine</text>
+<rect x="310" y="584" width="213" height="31" fill="#e9eff2" rx="4"/>
+<text x="416" y="605" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">54.55%</text>
+<text x="35" y="640" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">NHB MLP (adapted)</text>
+<rect x="310" y="619" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="640" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.67%</text>
+<text x="35" y="675" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Sparse MLP (SET)</text>
+<rect x="310" y="654" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="675" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">62.50%</text>
+<text x="35" y="710" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">TextCNN</text>
+<rect x="310" y="689" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="710" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">65.68%</text>
+<text x="35" y="745" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">FT-Transformer</text>
+<rect x="310" y="724" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="745" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">64.60%</text>
+<text x="35" y="780" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">DCN V2</text>
+<rect x="310" y="759" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="780" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">62.68%</text>
+<text x="35" y="815" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Tabular ResNet</text>
+<rect x="310" y="794" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="815" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.16%</text>
+<text x="35" y="850" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">TabNet</text>
+<rect x="310" y="829" width="213" height="31" fill="#e9eff2" rx="4"/>
+<text x="416" y="850" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">53.85%</text>
+<text x="35" y="885" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">TabM</text>
+<rect x="310" y="864" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="885" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">64.71%</text>
+<text x="35" y="920" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Extreme learning machine</text>
+<rect x="310" y="899" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="920" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">65.51%</text>
+<text x="35" y="955" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">Neural additive model</text>
+<rect x="310" y="934" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="955" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">64.71%</text>
+<text x="35" y="990" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">fastText (adapted)</text>
+<rect x="310" y="969" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="990" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.29%</text>
+<text x="35" y="1025" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">MiniLM + prediction head</text>
+<rect x="310" y="1004" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="416" y="1025" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.20%</text>
+<text x="35" y="1060" fill="#142e43" font-size="18" font-weight="400" text-anchor="start">task-DyVA (adapted)</text>
+<rect x="310" y="1039" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="416" y="1060" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">63.64%</text>
+<text x="653" y="158" fill="#142e43" font-size="19" font-weight="700" text-anchor="middle">MAE reduction</text>
+<text x="653" y="182" fill="#476174" font-size="16" font-weight="400" text-anchor="middle">537 splits</text>
+<rect x="547" y="199" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="653" y="220" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">3.14%</text>
+<rect x="547" y="234" width="213" height="31" fill="#006e62" rx="4"/>
+<text x="653" y="255" fill="white" font-size="18" font-weight="700" text-anchor="middle">3.27%</text>
+<rect x="547" y="269" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="290" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.43%</text>
+<rect x="547" y="304" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="325" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-3.14%</text>
+<rect x="547" y="339" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="360" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-0.41%</text>
+<rect x="547" y="374" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="653" y="395" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">1.97%</text>
+<rect x="547" y="409" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="430" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-0.26%</text>
+<rect x="547" y="444" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="653" y="465" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">3.01%</text>
+<rect x="547" y="479" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="653" y="500" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">2.15%</text>
+<rect x="547" y="514" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="653" y="535" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">2.50%</text>
+<rect x="547" y="549" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="570" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-5.68%</text>
+<rect x="547" y="584" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="605" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-2.71%</text>
+<rect x="547" y="619" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="640" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-0.51%</text>
+<rect x="547" y="654" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="675" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-1.43%</text>
+<rect x="547" y="689" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="710" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.90%</text>
+<rect x="547" y="724" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="745" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.56%</text>
+<rect x="547" y="759" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="780" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.12%</text>
+<rect x="547" y="794" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="815" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.51%</text>
+<rect x="547" y="829" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="850" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-5.02%</text>
+<rect x="547" y="864" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="885" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.99%</text>
+<rect x="547" y="899" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="920" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-1.75%</text>
+<rect x="547" y="934" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="955" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-0.10%</text>
+<rect x="547" y="969" width="213" height="31" fill="#fbe7df" rx="4"/>
+<text x="653" y="990" fill="#ac441f" font-size="18" font-weight="400" text-anchor="middle">-1.78%</text>
+<rect x="547" y="1004" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="1025" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.64%</text>
+<rect x="547" y="1039" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="653" y="1060" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">0.81%</text>
+<text x="890" y="158" fill="#142e43" font-size="19" font-weight="700" text-anchor="middle">Edit similarity</text>
+<text x="890" y="182" fill="#476174" font-size="16" font-weight="400" text-anchor="middle">41 splits</text>
+<rect x="784" y="199" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="890" y="220" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">48.51%</text>
+<rect x="784" y="234" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="255" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">50.29%</text>
+<rect x="784" y="269" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="290" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">48.83%</text>
+<rect x="784" y="304" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="890" y="325" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">46.90%</text>
+<rect x="784" y="339" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="360" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">51.54%</text>
+<rect x="784" y="374" width="213" height="31" fill="#006e62" rx="4"/>
+<text x="890" y="395" fill="white" font-size="18" font-weight="700" text-anchor="middle">52.10%</text>
+<rect x="784" y="409" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="430" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">51.89%</text>
+<rect x="784" y="444" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="890" y="465" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">46.67%</text>
+<rect x="784" y="479" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="500" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">51.08%</text>
+<rect x="784" y="514" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="535" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">50.29%</text>
+<rect x="784" y="549" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="890" y="570" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">47.54%</text>
+<rect x="784" y="584" width="213" height="31" fill="#e9eff2" rx="4"/>
+<text x="890" y="605" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">38.14%</text>
+<rect x="784" y="619" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="640" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">42.79%</text>
+<rect x="784" y="654" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="675" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">42.79%</text>
+<rect x="784" y="689" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="710" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">50.14%</text>
+<rect x="784" y="724" width="213" height="31" fill="#e9eff2" rx="4"/>
+<text x="890" y="745" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">41.08%</text>
+<rect x="784" y="759" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="780" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">42.89%</text>
+<rect x="784" y="794" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="890" y="815" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">45.90%</text>
+<rect x="784" y="829" width="213" height="31" fill="#e9eff2" rx="4"/>
+<text x="890" y="850" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">41.46%</text>
+<rect x="784" y="864" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="885" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">42.79%</text>
+<rect x="784" y="899" width="213" height="31" fill="#a7d4cb" rx="4"/>
+<text x="890" y="920" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">50.61%</text>
+<rect x="784" y="934" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="955" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">43.63%</text>
+<rect x="784" y="969" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="990" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">42.86%</text>
+<rect x="784" y="1004" width="213" height="31" fill="#c4dfdc" rx="4"/>
+<text x="890" y="1025" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">46.15%</text>
+<rect x="784" y="1039" width="213" height="31" fill="#dae9e9" rx="4"/>
+<text x="890" y="1060" fill="#142e43" font-size="18" font-weight="400" text-anchor="middle">42.79%</text>
+<text x="35" y="1110" fill="#476174" font-size="17" font-weight="400" text-anchor="start">Dark cells mark the highest displayed median, including ties. Rust indicates higher error than the baseline.</text>
+<text x="35" y="1142" fill="#476174" font-size="16" font-weight="400" text-anchor="start">MAE reduction is relative to a training-set constant. Edit similarity measures agreement with human responses.</text>
+</svg>
