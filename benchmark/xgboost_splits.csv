@@ -1,0 +1,6 @@
+task,split,n,median_mae_reduction_pct
+allocation,between,68,-15.8704
+regression,between,334,0.0825
+regression,within,135,16.5544
+matched_regression,between,135,8.1677
+matched_regression,within,135,16.5544

@@ -1,0 +1,6 @@
+task,split,metric,train_rows,validation_rows,test_rows,selected_round,baseline_id,baseline,candidate_test,baseline_test
+Intertemporal choice,within,accuracy,1809,603,603,5,18,Tabular ResNet,0.618573797678,0.651741293532
+Information sharing,between,accuracy,3697,1232,1232,5,6,Spline GAM,0.680194805195,0.68262987013
+Donation allocation,between,allocation_mae,1296,432,432,5,16,FT-Transformer,20.4021361112,20.9186576599
+Numerical estimation,between,mae,301,103,95,1,3,K-means prototype,275703.054365,272678.75512
+Anagram response,between,edit_similarity,174,57,65,3,24,MiniLM + prediction head,0.581025641026,0.608717948718

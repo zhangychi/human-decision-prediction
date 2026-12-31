@@ -16,6 +16,8 @@ def rows(path):
 
 def summarize():
     """Read the checked-in tables without altering any files."""
+    from src.selection import summary
+    summary()
     models = rows("benchmark/summary.csv")
     print(f"Collaboration | {len(models)} model families, rounded summaries")
     for field, label in (("accuracy_pct", "Accuracy"),

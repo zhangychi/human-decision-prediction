@@ -1,0 +1,10 @@
+task,split,datasets,train_rows,validation_rows,planned_test_rows,datasets_with_user_columns,baseline_checks
+Binary choice,single_between,42,12471,4150,4168,0,1050
+Binary choice,multi_between,9,6259,2073,2089,9,225
+Binary choice,multi_within,3,4364,1452,1459,3,75
+Numerical regression,single_between,10,1083,360,363,0,250
+Numerical regression,multi_between,16,33536,11203,11239,16,400
+Numerical regression,multi_within,11,14253,6853,6734,6,275
+Allocation,single_between,6,3161,1052,1055,0,150
+Anagram response,multi_between,2,79,29,31,2,50
+Anagram response,multi_within,1,36,20,20,1,25

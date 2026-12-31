@@ -30,6 +30,19 @@ Among the 537 eligible numerical splits, 469 involved regression and 68 involved
 
 Positive values indicate lower median relative error. The win count combines both families. Each median is computed from the split-level values, so averaging the two task medians cannot recover the pooled median.
 
+## Does the regression advantage persist for new participants?
+
+Only just. Across all 334 eligible between-participant regression splits, XGBoost reduced MAE by a median of 0.08%. Its median reduction on 68 allocation splits was −15.87%. All allocation splits in this comparison hold out participants.
+
+| Regression datasets | New participants | Returning participants |
+| --- | ---: | ---: |
+| All eligible in each column | +0.08% (334) | +16.55% (135) |
+| Same 135 datasets in both columns | +8.17% | +16.55% |
+
+Restricting the comparison to matched datasets changes the answer. On 98 of 135 datasets, the relative improvement was greater for returning participants. The median paired difference was 8.79 percentage points. It is computed within each dataset before taking the median. The prediction targets and training data can also change across splits.
+
+[XGBoost split summaries](xgboost_splits.csv) · [Independent history experiment](../examples/voting_prediction/README.md)
+
 ## Reading the table
 
 The rows are model families. Depending on the prediction target, a family can use different classification and regression estimators. The linear row uses SVM for classification and SVR for numerical prediction. An adapted model name describes the implementation used in the project. It does not claim exact replication of a published architecture.
@@ -53,6 +66,6 @@ The rows are model families. Depending on the prediction target, a family can us
 
 The breakdown includes the leader in median numerical improvement, the leader in frequency of improvement, the top edit-similarity model and two tree ensembles with different profiles across numerical task families. The selection is descriptive. There is no significance test or claim of general superiority.
 
-The two CSVs contain rounded summaries. The plotting script uses only the standard library. It regenerates the graphics, not the private experiments. The separate UCI example includes training and evaluation code.
+The CSVs contain rounded summaries. The plotting script uses only the standard library. It regenerates the graphics, not the private experiments. The separate UCI example includes training and evaluation code.
 
 [Return to the project](../README.md)
